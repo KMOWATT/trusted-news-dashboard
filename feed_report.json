@@ -3,7 +3,7 @@
     "source": "BBC News",
     "status": "ok",
     "rss": "https://feeds.bbci.co.uk/news/rss.xml",
-    "items": 23
+    "items": 25
   },
   {
     "source": "The Guardian",
@@ -15,7 +15,7 @@
     "source": "The Independent",
     "status": "ok",
     "rss": "https://www.independent.co.uk/us/rss",
-    "items": 1
+    "items": 7
   },
   {
     "source": "Der Spiegel",
@@ -31,7 +31,7 @@
     "source": "Frankfurter Allgemeine Zeitung (FAZ)",
     "status": "ok",
     "rss": "https://www.faz.net/rss/aktuell/",
-    "items": 23
+    "items": 24
   },
   {
     "source": "Tagesschau (ARD)",
@@ -69,7 +69,7 @@
     "source": "El País",
     "status": "ok",
     "rss": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
-    "items": 24
+    "items": 25
   },
   {
     "source": "El Mundo",
@@ -131,13 +131,13 @@
     "source": "ProPublica",
     "status": "ok",
     "rss": "https://feeds.propublica.org/propublica/main",
-    "items": 12
+    "items": 10
   },
   {
     "source": "The Intercept",
     "status": "ok",
     "rss": "https://theintercept.com/feed/",
-    "items": 18
+    "items": 20
   },
   {
     "source": "CBC/Radio-Canada",
@@ -253,7 +253,7 @@
     "source": "ICIJ",
     "status": "ok",
     "rss": "https://www.icij.org/feed/",
-    "items": 2
+    "items": 1
   },
   {
     "source": "Bellingcat",
@@ -291,9 +291,7 @@
   },
   {
     "source": "Premium Times",
-    "status": "ok",
-    "rss": "https://www.premiumtimesng.com/feed",
-    "items": 15
+    "status": "no RSS found"
   },
   {
     "source": "Nation Media Group",
@@ -317,7 +315,7 @@
     "source": "allAfrica.com",
     "status": "ok",
     "rss": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf",
-    "items": 24
+    "items": 25
   },
   {
     "source": "Folha de S.Paulo",
@@ -365,7 +363,7 @@
     "source": "Reforma",
     "status": "ok",
     "rss": "https://www.reforma.com/rss/portada.xml",
-    "items": 6
+    "items": 4
   },
   {
     "source": "Proceso",
